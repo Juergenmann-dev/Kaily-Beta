@@ -399,6 +399,18 @@
   }
   footer a { color: var(--accent); text-decoration: none; }
 
+  /* HINWEIS: KAILY IST BEI GOOGLE PLAY */
+  .hinweis {
+    position: relative;
+    z-index: 2;
+    background: #F0EBFF;
+    color: #1E1236;
+    text-align: center;
+    padding: 1rem 1.5rem;
+    font-size: 1.05rem;
+  }
+  .hinweis a { color: #5B21B6; font-weight: 600; white-space: nowrap; }
+
   /* ANIMATIONS */
   @keyframes fadeDown {
     from { opacity: 0; transform: translateY(-16px); }
@@ -426,6 +438,11 @@
 
 <div class="bg-layer"></div>
 <div class="stars" id="stars"></div>
+
+<aside class="hinweis">
+  <strong>KAILY gibt es jetzt bei Google Play.</strong> Die Beta ist vorbei, diese Seite ist von damals.
+  <a href="https://play.google.com/store/apps/details?id=de.kaily.epilepsiemanager">KAILY bei Google Play ansehen</a>
+</aside>
 
 <main>
 
