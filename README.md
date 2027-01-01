@@ -1,12 +1,14 @@
-# KAILY · Epilepsie-Begleiter (Android Beta)
+# KAILY · Epilepsie-Begleiter
 
 **Erkenne. Verstehe. Lebe freier.**
 
 KAILY ist eine App für Familien, die mit Epilepsie leben. Entstanden ist sie aus dem Alltag mit meinem Enkel: Bei einem Anfall zählt jede Sekunde, und niemand will dann in einer App suchen. Deshalb gilt bei KAILY: ein Tipp statt drei, große Knöpfe, klare Farben.
 
-🔗 **Beta-Seite:** https://juergenmann-dev.github.io/Kaily-Beta
+🔗 **Website:** https://kailyapp.de
 
-> Dieses Repository enthält die Landing Page der Android-Beta. Der App-Code ist privat, weil echte Gesundheitsdaten im Spiel sind. Im Gespräch zeige ich gern, wie es drinnen aussieht.
+▶️ **Android:** [KAILY bei Google Play](https://play.google.com/store/apps/details?id=de.kaily.epilepsiemanager), Early Access seit Weihnachten 2026. iOS ist in Arbeit.
+
+> Dieses Repository stellt KAILY vor, die frühere Beta-Seite leitet auf kailyapp.de weiter. Der App-Code ist privat, weil echte Gesundheitsdaten im Spiel sind. Im Gespräch zeige ich gern, wie es drinnen aussieht.
 
 ---
 
@@ -47,10 +49,10 @@ KAILY ist eine App für Familien, die mit Epilepsie leben. Entstanden ist sie au
 
 | | |
 |---|---|
-| **Android** | Java, Android SDK, Wear OS (eigenes Modul), Data Layer API für Handy ↔ Uhr |
-| **Backend** | Firebase (Auth, Realtime Database, Cloud Messaging, Functions) |
+| **Android** | Kotlin, Android SDK, Wear OS (eigenes Modul), Data Layer API für Handy ↔ Uhr |
+| **Backend** | Firebase (Auth, Realtime Database, Cloud Messaging) |
 | **Sicherheit** | Entsperren per Biometrie |
-| **Sprachen** | Deutsch, Englisch |
+| **Sprachen** | 30 Sprachen |
 | **iOS-Fassung** | Swift, SwiftUI, watchOS, HealthKit (separates Projekt) |
 
 ## Was ich dabei gelernt habe
